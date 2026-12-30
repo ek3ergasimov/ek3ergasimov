@@ -27,8 +27,6 @@ Boş vaxtlarımda: 1C:Enterprise üzərində POS / ERP proqramı və Android tə
 
 **Dillər:** İngilis dili, Rus dili
 
-## 🐍 İlan oyunu
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ek3ergasimov/ek3ergasimov/output/snake-dark.svg" />
   <img src="https://raw.githubusercontent.com/ek3ergasimov/ek3ergasimov/output/snake.svg" width="100%" alt="Contribution qrafikini yeyən ilan" />
