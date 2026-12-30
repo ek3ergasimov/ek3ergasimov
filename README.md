@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Salam,%20mən%20Ekber&fontSize=48&fontColor=ffffff&animation=fadeIn" width="100%" alt="Salam, mən Ekber" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=520&lines=POS+%2F+ERP+sistemləri;Android+tətbiqləri;Real+problemlər%2C+işlək+həllər" alt="POS / ERP sistemləri, Android tətbiqləri" />
+<img src="https://readme-typing-svg.demolab.com?size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=520&lines=POS+%2F+ERP+sistemləri;Android+tətbiqləri;Real+problemlər%2C+işlək+həllər" alt="POS / ERP sistemləri, Android tətbiqləri" />
 
 </div>
 
