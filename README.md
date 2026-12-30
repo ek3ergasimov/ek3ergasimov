@@ -1,21 +1,10 @@
 <div align="center">
-<img src="terminal.svg" width="100%" alt="Əkbər Qasımov, IT mütəxəssisi, 8+ il təcrübə" />
+<img src="terminal.svg" width="100%" alt="Əkbər Qasımov, IT, 4+ il təcrübə" />
 </div>
 
 ## Haqqımda
 
-IT sahəsində 8 ildən artıq təcrübəsi olan texniki mütəxəssisəm. Şəbəkə avadanlıqlarını konfiqurasiya edir, serverləri idarə edir və IT sistemlərinə texniki dəstək göstərirəm. Süni intellekt, proqramlaşdırma və IT infrastrukturunun avtomatlaşdırılması ilə maraqlanıram.
-
-## İş təcrübəsi
-
-**Gold Naftalan Hotel & Gold Gulustan Restaurant** · 2022–2026
-
-- LAN/Wi-Fi infrastrukturunun idarə olunması və monitorinqi
-- Router, switch və digər şəbəkə avadanlıqlarının konfiqurasiyası
-- İstifadəçilərə gündəlik IT dəstəyi (hardware və software)
-- Kompüter, printer və ofis avadanlıqlarının quraşdırılması və xidməti
-- Sistem təhlükəsizliyi və şəbəkənin stabil işləməsi
-- Proqram təminatının quraşdırılması və idarə edilməsi
+IT sahəsində 4 ildən artıq təcrübəm var. Şəbəkə avadanlıqlarını konfiqurasiya edir, serverləri idarə edir və IT sistemlərinə texniki dəstək göstərirəm. Süni intellekt, proqramlaşdırma və IT infrastrukturunun avtomatlaşdırılması ilə maraqlanıram.
 
 ## Texniki biliklər
 
