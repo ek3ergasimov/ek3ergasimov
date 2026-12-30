@@ -1,31 +1,51 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Salam,%20mən%20Ekber&fontSize=48&fontColor=ffffff&animation=fadeIn" width="100%" alt="Salam, mən Ekber" />
-
-<img src="typing.svg" alt="POS / ERP sistemləri, Android tətbiqləri" />
-
+<img src="terminal.svg" width="100%" alt="Əkbər Qasımov, IT mütəxəssisi, 8+ il təcrübə" />
 </div>
 
-### Haqqımda
+## Haqqımda
 
-- 🧾 1C:Enterprise üzərində satış və anbar proqramı (POS / ERP) hazırlayıram
-- 📱 Android tətbiqləri hazırlayıram (Kotlin, Jetpack Compose): barkodla inventar və s.
-- 🎯 Məqsədim: gündəlik işi asanlaşdıran sadə alətlər
+IT sahəsində 8 ildən artıq təcrübəsi olan texniki mütəxəssisəm. Şəbəkə avadanlıqlarını konfiqurasiya edir, serverləri idarə edir və IT sistemlərinə texniki dəstək göstərirəm. Süni intellekt, proqramlaşdırma və IT infrastrukturunun avtomatlaşdırılması ilə maraqlanıram.
 
-### Texnologiyalar
+## İş təcrübəsi
+
+**Gold Naftalan Hotel & Gold Gulustan Restaurant** · 2022–2026
+
+- LAN/Wi-Fi infrastrukturunun idarə olunması və monitorinqi
+- Router, switch və digər şəbəkə avadanlıqlarının konfiqurasiyası
+- İstifadəçilərə gündəlik IT dəstəyi (hardware və software)
+- Kompüter, printer və ofis avadanlıqlarının quraşdırılması və xidməti
+- Sistem təhlükəsizliyi və şəbəkənin stabil işləməsi
+- Proqram təminatının quraşdırılması və idarə edilməsi
+
+## Texniki biliklər
+
+| Sahə | Biliklər |
+|---|---|
+| 🖥️ Sistemlər | Windows, Linux, Windows Server, Linux Server, SSH |
+| 🌐 Şəbəkə | MikroTik, Ubiquiti UniFi Controller, HPE, LAN / Wi-Fi |
+| 📹 Təhlükəsizlik | CCTV kamera sistemlərinin quraşdırılması və idarəsi |
+| 🗄️ Verilənlər bazası | MySQL, XAMPP, WAMP |
+| 🛠️ IT dəstək | Backup və arxivləmə, məlumat bərpası, Help Desk, printer və periferiya |
+| 🤖 Əlavə | Süni intellekt alətləri ilə iş, innovasiya və yaradıcılıq |
+
+## Proqramlaşdırma
 
 <p>
-<img src="https://skillicons.dev/icons?i=kotlin,androidstudio,gradle,git,github" alt="Kotlin, Android Studio, Gradle, Git, GitHub" />
+<img src="https://skillicons.dev/icons?i=py,ts,js,html,css,nodejs,react,kotlin,mysql,linux,windows,bash,git&perline=7" alt="Python, TypeScript, JavaScript, HTML, CSS, Node.js, React Native, Kotlin, MySQL, Linux, Windows, Bash, Git" />
 </p>
 
-### 🐍 İlan oyunu
+Boş vaxtlarımda: 1C:Enterprise üzərində POS / ERP proqramı və Android tətbiqləri.
+
+**Dillər:** İngilis dili, Rus dili
+
+## 🐍 İlan oyunu
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ek3ergasimov/ek3ergasimov/output/snake-dark.svg" />
   <img src="https://raw.githubusercontent.com/ek3ergasimov/ek3ergasimov/output/snake.svg" width="100%" alt="Contribution qrafikini yeyən ilan" />
 </picture>
 
-### 📊 Statistika
+## 📊 Statistika
 
 <div align="center">
 <img src="https://streak-stats.demolab.com?user=ek3ergasimov&theme=tokyonight&hide_border=true" alt="Ardıcıl aktivlik" />
@@ -34,5 +54,3 @@
 <br/>
 <img src="https://komarev.com/ghpvc/?username=ek3ergasimov&color=36BCF7&style=flat-square&label=Baxış+sayı" alt="Profil baxış sayı" />
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt="" />
